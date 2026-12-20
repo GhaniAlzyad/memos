@@ -124,3 +124,39 @@
     outline-offset: 1px;
   }
 }
+/* =========================================================
+   Notion Dark Mode Override untuk Memos (@usememos/ui)
+   ========================================================= */
+@layer theme {
+  :root {
+    --mu-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+
+  [data-theme="dark"] {
+    /* Latar belakang utama & permukaan kartu */
+    --mu-canvas: #191919;          /* Latar utama khas Notion dark */
+    --mu-surface: #202020;         /* Latar kartu memo & sidebar */
+    --mu-well: #252525;            /* Input, blok kode, area dalam */
+    --mu-hover: #2C2C2C;           /* Efek hover lembut */
+
+    /* Garis batas & tipografi */
+    --mu-line: #2F2F2F;            /* Border tipis & elegan */
+    --mu-text: #D4D4D4;            /* Teks utama putih tulang (tidak silau) */
+    --mu-text-secondary: #9B9A97;  /* Teks sekunder / tanggal / meta */
+
+    /* Aksen & interaksi */
+    --mu-primary: #2EAADC;         /* Biru khas link/aksen Notion */
+    --mu-focus: #2EAADC;
+    --mu-danger: #EB5757;
+    --mu-warning: #E9B949;
+
+    /* Sudut membulat lebih modern & rapi */
+    --mu-radius-md: 8px;
+  }
+}
+
+@layer base {
+  body {
+    font-family: var(--mu-font-sans);
+  }
+}

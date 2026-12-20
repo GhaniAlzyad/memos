@@ -134,21 +134,21 @@
 
   [data-theme="dark"] {
     /* Latar belakang utama & permukaan kartu */
-    --mu-canvas: #191919;          /* Latar utama khas Notion dark */
-    --mu-surface: #202020;         /* Latar kartu memo & sidebar */
-    --mu-well: #252525;            /* Input, blok kode, area dalam */
-    --mu-hover: #2C2C2C;           /* Efek hover lembut */
+    --mu-canvas: #191919; /* Latar utama khas Notion dark */
+    --mu-surface: #202020; /* Latar kartu memo & sidebar */
+    --mu-well: #252525; /* Input, blok kode, area dalam */
+    --mu-hover: #2c2c2c; /* Efek hover lembut */
 
     /* Garis batas & tipografi */
-    --mu-line: #2F2F2F;            /* Border tipis & elegan */
-    --mu-text: #D4D4D4;            /* Teks utama putih tulang (tidak silau) */
-    --mu-text-secondary: #9B9A97;  /* Teks sekunder / tanggal / meta */
+    --mu-line: #2f2f2f; /* Border tipis & elegan */
+    --mu-text: #d4d4d4; /* Teks utama putih tulang (tidak silau) */
+    --mu-text-secondary: #9b9a97; /* Teks sekunder / tanggal / meta */
 
     /* Aksen & interaksi */
-    --mu-primary: #2EAADC;         /* Biru khas link/aksen Notion */
-    --mu-focus: #2EAADC;
-    --mu-danger: #EB5757;
-    --mu-warning: #E9B949;
+    --mu-primary: #2eaadc; /* Biru khas link/aksen Notion */
+    --mu-focus: #2eaadc;
+    --mu-danger: #eb5757;
+    --mu-warning: #e9b949;
 
     /* Sudut membulat lebih modern & rapi */
     --mu-radius-md: 8px;
